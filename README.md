@@ -1,5 +1,5 @@
 # 💫 About Me:
-My name is Pradyptha Ghiffarel Nurathallah.<br>I'm a student in Universitas Budi Luhur.<br>I'am majoring in computer system.
+My name is Pradyptha Ghiffarel Nurathallah.<br>I'm a student in Universitas Budi Luhur.<br>I'm majoring in computer system.
 
 
 ## 🌐 Socials:
